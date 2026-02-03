@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Landing Page</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        color: #102a43;
+        background: radial-gradient(circle at top, #eef2ff 0%, #f5f7fb 55%, #fef3f2 100%);
+      }
+      .container {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 48px 20px;
+      }
+      .card {
+        max-width: 520px;
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 40px 32px;
+        box-shadow: 0 24px 60px rgba(16, 42, 67, 0.16);
+        text-align: center;
+        border: 1px solid #e0e7ff;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 2.25rem;
+        color: #312e81;
+      }
+      p {
+        margin: 0 0 24px;
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #52606d;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+      }
+      .button {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 999px;
+        border: 1px solid #4338ca;
+        text-decoration: none;
+        font-weight: 600;
+        color: #4338ca;
+        background: #eef2ff;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .button.primary {
+        background: linear-gradient(135deg, #4338ca, #f97316);
+        color: #ffffff;
+        border-color: transparent;
+        box-shadow: 0 12px 24px rgba(67, 56, 202, 0.35);
+      }
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(67, 56, 202, 0.2);
+      }
+      .note {
+        margin-top: 28px;
+        font-size: 0.85rem;
+        color: #7b8794;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <main class="card">
+        <h1>Welcome to Ayub</h1>
+        <p>
+          A clean, minimal landing page that highlights your product in seconds.
+          Keep the message focused, the layout simple, and the experience fast.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#get-started">Get Started</a>
+          <a class="button" href="#learn-more">Learn More</a>
+        </div>
+        <div class="note">No clutter. No noise. Just the essentials.</div>
+      </main>
+    </div>
+  </body>
+</html>
